@@ -4,7 +4,7 @@ A Python executable made with Pygame. Made because gooch wanted a wheel spinner 
 
 ## How to run
 
-Either run the file main.exe
+Either run the file main.exe located in the dist folder
 
 **or**
 
